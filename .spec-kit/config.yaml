@@ -1,0 +1,9 @@
+# Spec-Kit configuration for Evolution of Todo project
+version: 1.0
+features:
+  - task-crud
+  - task-organization
+  - advanced-intelligent
+specs_dir: specs/
+output_dir: src/
+template_engine: jinja2

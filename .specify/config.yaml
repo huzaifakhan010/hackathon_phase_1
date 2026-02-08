@@ -1,0 +1,15 @@
+# Spec-Kit Plus configuration for Evolution of Todo project
+version: 1.0
+features:
+  - task-crud
+  - task-organization
+  - advanced-intelligent
+specs_dir: specs/
+output_dir: src/
+template_engine: jinja2
+ai_provider: qwen
+workflow:
+  - spec
+  - plan
+  - tasks
+  - implement
